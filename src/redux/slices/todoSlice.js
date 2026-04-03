@@ -1,7 +1,7 @@
 import { createSlice, nanoid } from "@reduxjs/toolkit";
 
 const initialState = {
-    todoList: [{ id: 1, data: 'Learn redux' }]
+    todoList: []
 }
 
 const TodoSclice = createSlice({
@@ -12,10 +12,14 @@ const TodoSclice = createSlice({
             state.todoList.push({ id: nanoid(), data: action.payload })
         },
         DeleteTodo: (state, action) => {
-            console.log("Delete Roof", action)
+            state.todoList = state.todoList.filter(
+                (item) => item.id !== action.payload
+            );
         },
         EditTodo: (state, action) => {
-            console.log("Edit Todo Roof", action)
+            const { id, data } = action.payload;
+            let getValue = state.todoList.find((data) => data.id == id);
+            if (getValue) getValue.data = data
         },
     }
 })
