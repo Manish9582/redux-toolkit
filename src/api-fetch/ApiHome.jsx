@@ -15,10 +15,12 @@ export const ApiHome = () => {
   if (error) return <p>Error: {error}</p>;
 
   return (
-    <div>
-      {data?.map((item) => (
-        <p key={item.id}>{item.title}</p>
-      ))}
+    <div className="flex justify-center w-full h-full">
+      <div>
+        {data?.map((item, index) => (
+          <p key={item.id} className="mt-1">{index + 1} {item.title}</p>
+        ))}
+      </div>
     </div>
   );
 };
