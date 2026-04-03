@@ -7,7 +7,9 @@ export const MainLayout = () => {
     return (
         <div>
             <Header />
-            <Outlet />
+            <div className="mt-4 h-[65vh] overflow-y-auto">
+                <Outlet />
+            </div>
             <Fotter />
         </div>
     )

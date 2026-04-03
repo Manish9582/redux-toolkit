@@ -2,7 +2,7 @@ import React from 'react'
 
 export const Fotter = () => {
   return (
-    <footer className="bg-neutral-primary-soft mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+    <footer className="bg-neutral-primary-soft mx-auto w-full max-w-screen-xl p-4">
       <hr className="my-6 border-default sm:mx-auto lg:my-8" />
       <div className="sm:flex sm:items-center sm:justify-between">
         <span className="text-sm text-body sm:text-center">
