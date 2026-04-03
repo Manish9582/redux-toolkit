@@ -8,7 +8,7 @@ export const Header = () => {
         <nav className="flex items-center justify-between h-16 lg:h-20">
           <div className="flex-shrink-0">
             <NavLink href="/" title="" className="flex">
-              <strong className='text-2xl text-center'>Redux <br /> Learning</strong>
+              <strong className='text-2xl text-center text-blue-700'>Redux</strong>
             </NavLink>
           </div>
           <div className="hidden lg:flex lg:items-center lg:ml-auto lg:space-x-10">
